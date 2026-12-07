@@ -2,11 +2,11 @@ from mahasiswa import Mahasiswa
 
 class Menu:
     def __init__(self, data_mahasiswa):
-        self.data_mahasiswa = data_mahasiswa
+        self._data_mahasiswa = data_mahasiswa
 
     def jalankan(self):
         while True:
-            print("=== DATA MAHASISWA ===")
+            print("=== SISTEM DATA MAHASISWA ===")
             print("1. Tambah Mahasiswa")
             print("2. Cari Mahasiswa")
             print("3. Hapus Mahasiswa")
